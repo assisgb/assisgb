@@ -1,6 +1,6 @@
 # Olá, eu sou o Gabriel Assis 👋
 
-Estudante de **Engenharia de Software na UFAM** (Manaus) e estagiário com **desenvolvimento Android embarcado** (AOSP), migrando para **AI Engineer**. Trabalho com Python e IA em pesquisa e projetos: auditoria de LLMs, visão computacional em Jetson e machine learning aplicado.
+Estudante de **Engenharia de Software na UFAM** (Manaus) e estagiário com **desenvolvimento Android embarcado** (AOSP) e **AI Engineering**. Trabalho com Python e IA em pesquisa e projetos: auditoria de LLMs, visão computacional em Jetson e machine learning aplicado.
 
 - 🎓 Engenharia de Software, UFAM (4º período)
 - 💼 Estagiário, desenvolvimento Android embarcado
