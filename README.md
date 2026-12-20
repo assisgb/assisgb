@@ -1,6 +1,6 @@
 # Hi, I'm Gabriel Assis 👋
 
-**Software Engineering student at UFAM** (Manaus, Brazil) and intern in **embedded Android development** (AOSP), moving into **AI Engineering**. I work with Python and AI in research and side projects: LLM auditing, computer vision on Jetson, and applied machine learning.
+**Software Engineering student at UFAM** (Manaus, Brazil) and intern in **embedded Android development** (AOSP), and **AI Engineering**. I work with Python and AI in research and side projects: LLM auditing, computer vision on Jetson, and applied machine learning.
 
 - 🎓 Software Engineering, UFAM (4th semester)
 - 💼 Intern, embedded Android development (AOSP)
